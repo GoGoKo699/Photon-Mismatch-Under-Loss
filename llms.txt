@@ -1,0 +1,18 @@
+# Photon Mismatch Under Loss
+
+> Detect one uniformly located, internally orthogonal photon among otherwise identical photons. The spatial interferometer is fixed, auxiliary inputs are vacuum and independent losses do not reveal the surviving inputs. Power is per launched batch.
+
+## Read by question
+
+- [Overview](README.md) and [proof map](science/README.md) give the physical result and the unresolved interval.
+- [Model](science/model.md) defines the hypotheses, resource boundary, pair test, heralded comparison and impurity derivative.
+- [Universal bound](science/bound.md) proves the support-dependent trace estimate and the scalar envelope. Only the low-transmission branch is generally attained for even batches.
+- [Crossover](science/crossover.md) proves persistence of a strict advantage and the form of finite optimizers in the established pair interval.
+- [Fourier networks](science/fourier.md) treats complete versus partial counts, the prime-power criterion, the six-port calculation and the restricted phase-sensing connection.
+- [Stability](science/stability.md) fixes transmission and takes the false-alarm budget to zero while allowing network size to vary. It supplies no finite-error rate.
+
+## Study and check
+
+- [Tutorial bridge](learning/ANCHOR.md) and [30 milestones](learning/MILESTONES.md) connect two-photon interference to the limiting argument.
+- [Related work](references/README.md) and [bibliography](references/sources.bib) identify imported results.
+- [Finite checks](verification/README.md) describe how to run [verify.py](verification/verify.py).

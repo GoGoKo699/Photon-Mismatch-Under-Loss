@@ -53,7 +53,7 @@ This approaches $`p`$ at fixed transmission. It is also an upper bound if the mo
 
 ## What the single tag measures
 
-With one input in a pure state overlapping $`a`$ by amplitude $`c`$, the output law is the mixture of $`P_0`$ and $`P_1`$ with weights $`|c|^2`$ and $`1-|c|^2`$. Cross terms vanish after tracing the labels, including those in the lost light. A dark flag probability therefore scales by $`1-|c|^2`$.
+With one uniformly chosen input in a pure state overlapping $`a`$ by amplitude $`c`$, the output law is the mixture of $`P_0`$ and $`P_1`$ with weights $`|c|^2`$ and $`1-|c|^2`$. Cross terms vanish after tracing the labels, including those in the lost light. A dark flag probability therefore scales by $`1-|c|^2`$.
 
 For independent source impurities of probability $`u`$ per input, each in a state supported orthogonally to $`a`$, let $`F(u)`$ be the probability of a zero-false-alarm flag. The one-error term in the mixture gives
 
