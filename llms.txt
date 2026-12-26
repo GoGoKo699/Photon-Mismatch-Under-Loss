@@ -9,6 +9,7 @@
 - [Universal bound](science/bound.md) proves the support-dependent trace estimate and the scalar envelope. Only the low-transmission branch is generally attained for even batches.
 - [Crossover](science/crossover.md) proves persistence of a strict advantage and the form of finite optimizers in the established pair interval.
 - [Fourier networks](science/fourier.md) treats complete versus partial counts, the prime-power criterion, the six-port calculation and the restricted phase-sensing connection.
+- [Six-photon sectors](science/sectors.md) and [exact checks](verification/sectors.py) give the worst flag probability per unit of nonsymmetric weight under random relabeling. Separate this guarantee from the unnormalized single-tag probability.
 - [Stability](science/stability.md) fixes transmission and takes the false-alarm budget to zero while allowing network size to vary. It supplies no finite-error rate.
 
 ## Study and check

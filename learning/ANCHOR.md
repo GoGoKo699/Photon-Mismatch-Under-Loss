@@ -20,6 +20,20 @@ Number the Fourier ports 0, 1, 2. Three matching photons, one per input, can pro
 
 Every two-count record in this three-port example has a bright completion. A six-port device can flag the four-count record 0, 1, 2, 4. The [Fourier argument](../science/fourier.md) explains the difference. Proving that every zero-residue record is bright requires an additional support theorem at prime powers. A symmetry rule alone only excludes nonzero residues.
 
+## Which defect is hardest to see?
+
+Keep the six-port device and allow arbitrary correlations between the internal slots. A symmetric internal vector is unchanged by every assignment of the inputs. Its spatial amplitudes therefore add just as they did for identical wave packets in Tichy's Eq. (40). The same records remain forbidden. Try adding two port labels to 0, 1, 2, 4. The missing pair must sum to five modulo six. The three unordered possibilities are 0 and 5, 1 and 4, or 2 and 3. All three completions cancel.
+
+For a general internal state the two assignments in a cross term can leave different internal vectors. Their overlap measures the permutation taking one assignment to the other. Randomly permuting the inputs after the state is fixed averages these overlaps over relabelings. The [sector calculation](../science/sectors.md) gives one response per symmetry type.
+
+For a check, place a single orthogonal tag in one of the six inputs. Its squared projection onto the equal superposition of tag positions is $`1/6`$. The five independent differences between positions form the standard sector $`(5,1)`$. At 90% transmission the tag probability is therefore
+
+```math
+\frac56\times 0.623295=0.5194125.
+```
+
+The tag has no component in $`(4,2)`$, whose response per unit nonsymmetric weight is only $`0.562788`$. Compare this with $`0.623295`$ after dividing the tag probability by its nonsymmetric weight. The [many-block proof](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/604f2e05fab6fa8425baa51b2a23c8a8ce13caee/science/random-blocks.md) explains why the standard sector becomes decisive when the shuffle spans two or more arrays.
+
 ## From the tutorial notation to the bound
 
 The tutorial uses occupation lists for both ends of the interferometer. Here an input has at most one photon per port, so its occupation list is a subset $`T`$. Use $`U_{ri}`$ for propagation from input $`i`$ to output $`r`$ and record the output as $`z`$. The tutorial's sum over indistinguishable assignments becomes the permanent with repeated output rows. Dividing by $`\sqrt{\prod_r z_r!}`$ converts the repeated-row permanent to the amplitude for a normalized output state.
