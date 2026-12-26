@@ -6,7 +6,7 @@ At transmission $`\eta=0.9`$ a uniformly rewired six-port Fourier interferometer
 \Pr(\mathrm{flag})\ge 0.562788\,(1-F).
 ```
 
-Here $`F`$ is the weight of the internal state on the totally symmetric subspace. The constant is exact. The least detectable nonsymmetric sector has shape $`(4,2)`$, which already occurs with two internal levels. Uniformly rewired balanced pairs give $`0.486`$ in the same normalization. The [many-block proof](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/main/science/random-blocks.md) explains why the minimizing sector changes when a second block is added.
+Here $`F`$ is the weight of the internal state on the totally symmetric subspace. The constant is exact. The least detectable nonsymmetric sector has shape $`(4,2)`$, which already occurs with two internal levels. Uniformly rewired balanced pairs give $`0.486`$ in the same normalization. The [many-block proof](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/604f2e05fab6fa8425baa51b2a23c8a8ce13caee/science/random-blocks.md) explains why the minimizing sector changes when a second block is added.
 
 Use one photon per input. Fix any joint internal state before choosing the random permutation. Keep the [optics and loss assumptions](model.md), including independent transmission $`\eta`$, vacuum auxiliaries, number counts with no internal resolution, no loss flags and no dark counts. For the ratio take $`F\lt1`$. A symmetric state must never produce a flag.
 

@@ -10,6 +10,10 @@ A count pattern can certify a mismatch if identical photons could never have pro
 4. [Fourier networks](fourier.md) provide the high-transmission competitor. The support of a circulant determinant determines whether incomplete counts can help. The six-port example can be reproduced with [integer arithmetic](../verification/README.md).
 5. [Stability](stability.md) replaces a kernel by a small-singular-value subspace. It addresses the possibility of choosing a larger interferometer each time the permitted false-alarm probability decreases.
 
+## From one tag to correlated defects
+
+The [six-photon sector analysis](sectors.md) uses the same impossible records and lets the internal state vary before random wiring. The ratio per unit of nonsymmetric weight tests more than the single-tag direction. The 90% six-port minimum occurs in a sector with two boxes below the first row. This calculation supplies the local input to the [many-block comparison](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/604f2e05fab6fa8425baa51b2a23c8a8ce13caee/science/random-blocks.md).
+
 ## What the bounds leave open
 
 At fixed transmission $`p`$, write $`b(p)`$ for the supremum of zero-false-alarm power over finite even batches. A block of any size can be repeated twice to give an even batch. The results imply

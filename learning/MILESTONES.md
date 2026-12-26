@@ -36,7 +36,7 @@ Builds on M04 · [Many-particle interference](ANCHOR.md) · [Count amplitudes](.
 
 ### M06 · Where can losses be placed?
 
-Couple each mode to vacuum with the same transmission. Move the unitary through these couplings and trace out the lost outputs. The two equivalent descriptions let us switch between random input subsets and thinning output counts.
+Couple each mode to vacuum with the same transmission. Move the unitary through these couplings and trace out the lost outputs. The two equivalent descriptions let us switch between random input subsets and thinning output counts. When a port contains two photons, count the two ways to retain just one of them.
 
 Builds on M03, M05 · [Two views of loss](../science/model.md#two-views-of-loss)
 
@@ -48,9 +48,9 @@ Builds on M06 · [Loss record](../science/model.md#why-the-loss-record-matters)
 
 ### M08 · Which records may trigger a conclusive alarm?
 
-Write both alarm probabilities as sums over counts. Show why zero false alarms force rejection of every record possible under matching inputs. This turns the decision problem into a question about vanishing amplitudes.
+Write both alarm probabilities as sums over counts. Show why zero false alarms exclude every record possible under matching inputs from the flag set. Explain why a symmetric internal state gives the same output law even if its slots are entangled.
 
-Builds on M05, M07 · [Decision rule](../science/model.md#experiment)
+Builds on M05, M07 · [Decision rule](../science/model.md#experiment) · [Symmetric sources](ANCHOR.md#which-defect-is-hardest-to-see)
 
 ### M09 · How can we track all possible inputs?
 
@@ -74,9 +74,9 @@ Builds on M02, M06, M08 · [Pair test](../science/model.md#the-pair-test)
 
 ### M12 · How well can a lossless array perform?
 
-Use the tag's uniform Fourier output to obtain detection probability $`1-1/n`$. Isolate the equal superposition of tag positions inside the uniform mixture. Explain why its spatial statistics prevent any further improvement.
+Use the tag's uniform Fourier output to obtain detection probability $`1-1/n`$. Isolate the equal superposition of tag positions inside the uniform mixture. Explain why its spatial statistics prevent any further improvement. At six inputs identify the remaining five dimensions and name a symmetry type that a single tag cannot probe.
 
-Builds on M02, M10 · [Symmetric component](../science/fourier.md#what-a-complete-count-reveals)
+Builds on M02, M10 · [Symmetric component](../science/fourier.md#what-a-complete-count-reveals) · [Six-slot sectors](../science/sectors.md)
 
 ### M13 · How valuable would a monitor be?
 
@@ -140,7 +140,7 @@ Builds on M06, M10 · [Bright completions](../science/fourier.md#which-lost-reco
 
 ### M23 · How does the opposite direction produce a detectable event?
 
-Start from a dark full record of zero residue. Merge two nonzero labels while preserving the residue. At the first bright record, construct a dark partial record and show that the surviving tag can actually produce it.
+Start from a dark full record of zero residue. Merge two nonzero labels while preserving the residue. At the first bright record, construct a dark partial record and show that the surviving tag can actually produce it. For 0124, list all completions of zero residue and check that each amplitude vanishes.
 
 Builds on M07, M22 · [First bright completion](../science/fourier.md#which-lost-records-can-help)
 
@@ -148,7 +148,9 @@ Builds on M07, M22 · [First bright completion](../science/fourier.md#which-lost
 
 Reproduce the four-count contribution from the orbit of 0124. Sum the five-count orbits, add the full records and evaluate at 90% transmission. Compare with the best Fourier block requiring all its photons to survive.
 
-Builds on M21, M23 · [Orbit table](../science/fourier.md#three-ports-and-six-ports) · [Exact enumeration](../verification/verify.py)
+Next let the internal state be arbitrary and shuffle the inputs uniformly. Check that there are 6, 54 and 394 forbidden records with four, five and six counts. For $`(4,2)`$ weight the corresponding conditional probabilities $`2/27`$, $`25/81`$ and $`68/81`$ by the binomial count probabilities. Compare the sum with the result obtained by averaging over surviving inputs first.
+
+Builds on M21, M23 · [Orbit table](../science/fourier.md#three-ports-and-six-ports) · [Exact enumeration](../verification/verify.py) · [Sector responses](../science/sectors.md)
 
 ### M25 · What sensitivity does the tag describe?
 
@@ -184,4 +186,6 @@ Builds on M17, M19, M28 · [Three limiting cases](../science/stability.md#three-
 
 At half transmission compare paired, broadly mixed and monitored receivers as the batch grows. At 90% compare the verified six-port rate with the universal ceiling. Identify which statements prove optimality and which leave room for a better design.
 
-Builds on M13, M20, M24, M25, M29 · [Broad mixing](../science/stability.md#consequence-for-broadly-mixed-inputs) · [Fourier rates](../science/fourier.md) · [Universal bound](../science/bound.md)
+For the correlated-source question divide the single-tag rate by $`5/6`$ before comparing it with the weakest six-slot sector. Explain why the separate block flag probabilities alone cannot determine the probability of any flag in a twelve-input experiment.
+
+Builds on M13, M20, M24, M25, M29 · [Broad mixing](../science/stability.md#consequence-for-broadly-mixed-inputs) · [Fourier rates](../science/fourier.md) · [Universal bound](../science/bound.md) · [Correlated defects](../science/sectors.md)

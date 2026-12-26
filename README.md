@@ -26,6 +26,12 @@ Two further results explain the role of loss.
 - [Allowing rare false alarms](science/stability.md) preserves the low-transmission optimum in the limit, even for growing networks. At or below 50% transmission, detection probability tends to zero if the largest normalized input intensity in any output row tends to zero.
 - [Fourier multiports](science/fourier.md) gain information from incomplete counts exactly when their size is not a prime power and transmission is strictly between zero and one. With six ports at 90% transmission, these counts lift detection from 44.28675% to 51.94125%.
 
+## Does one mismatched photon predict the worst case?
+
+At six inputs it misses the hardest defect. Allow an arbitrary joint internal state fixed before a uniform shuffle. Measure the fraction of its weight outside the symmetric subspace that a conclusive flag detects. At 90% transmission the [complete six-port calculation](science/sectors.md) guarantees **0.562788** per unit of that weight. Three random balanced pairs guarantee **0.486**. Keeping only complete records would lose this advantage.
+
+The [correlated-block theorem in Photon Indistinguishability Certification](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/604f2e05fab6fa8425baa51b2a23c8a8ce13caee/science/random-blocks.md) uses this spectrum to show that one orthogonal photon *does* attain the worst ratio when two or more six-ports are randomly wired together. For every multiple of six with at least twelve inputs the ratio is $`0.5194125 n/(n-1)`$. Here the tag's symmetric weight is $`1/n`$. This comparison between designs leaves the single-tag optimization over all passive networks open at high transmission.
+
 ## Read or reproduce
 
 Start with the [scientific guide](science/README.md) or go directly to the [model](science/model.md), [universal bound](science/bound.md) and [crossover proof](science/crossover.md). The [related work](references/README.md) separates the lossless benchmark, Fourier suppression theorems and earlier phase-sensing results from this optimization.
@@ -36,6 +42,7 @@ Run the [exact finite checks](verification/README.md) from the repository root w
 
 ```bash
 python3 verification/verify.py
+python3 verification/sectors.py
 ```
 
 ## Purpose and contact

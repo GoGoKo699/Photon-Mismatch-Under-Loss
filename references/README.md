@@ -21,3 +21,7 @@ Conditioning on the full surviving input set would allow a different interferome
 [Photon Distillation Yield Limits](https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/science/THEOREM.md) separates one-error amplitudes to optimize a designated surviving photon. Our receiver measures all outputs. [Photonic Cycle Phase Cost](https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/science/model.md) has identical loss sectors for its two phase hypotheses because every proper subset breaks the cycle. In the mismatch problem a proper subset can itself carry a certificate.
 
 [Bibliography](sources.bib) · [Optics tutorial](../learning/ANCHOR.md) · [Scientific guide](../science/README.md)
+
+## Correlated inputs and random wiring
+
+[Photon Indistinguishability Certification](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/604f2e05fab6fa8425baa51b2a23c8a8ce13caee/science/random-blocks.md) supplies the symmetric-weight criterion and the proof for several blocks. The [local spectrum](../science/sectors.md) here gives the full six-input table for that proof. Schur averaging and the Frobenius character formula are standard representation theory, as in Bruce E. Sagan, *The Symmetric Group*, second edition, Chapters 2 and 4. The distinction from the single-tag experiment is visible already at six inputs, where the standard representation does not minimize detection at 90% transmission.
